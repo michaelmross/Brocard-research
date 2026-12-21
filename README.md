@@ -32,7 +32,7 @@ The [synopsis](RESULTS.md) works through the example $P=29$, explains why the su
 - For the question at **every sufficiently large root**, start with [note 4](papers/reciprocal_rows.pdf) and follow the row estimates in notes 5–9.
 - For the question about **correcting individual integers**, read [note 21](papers/long_columns_and_unique_multiples.pdf) before [note 22](papers/private_product_cancellation.pdf). Section 12 of note 22 identifies the inputs from notes 11, 12, 15 and 21.
 
-*Computational origins.* *The [Fast Ribbon Algorithm](https://michaelmross.github.io/fast_ribbon_algorithm.html)* introduces the multiplication-table method that motivated this collection. It includes an interactive demonstration, five downloadable JavaScript programs, experimental results and an analysis of predictive sieve cutoffs.
+**Computational origins. [The Fast Ribbon Algorithm](https://michaelmross.github.io/fast_ribbon_algorithm.html)** introduces the multiplication-table method that motivated this collection. It includes an interactive demonstration, five downloadable JavaScript programs, experimental results and an analysis of predictive sieve cutoffs.
 
 ## Prime counts and exceptional roots
 
