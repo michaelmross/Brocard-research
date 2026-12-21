@@ -1,10 +1,8 @@
 # Brocard’s conjecture and primes between squares
 
-[![tier-1 selftests](https://github.com/michaelmross/Brocard-research/actions/workflows/self-test.yml/badge.svg)](https://github.com/michaelmross/Brocard-research/actions/workflows/self-test.yml)
-
 **Research drafts · Michael M. Ross · December 21, 2026**
 
-22 notes and one technical supplement · 300 pages · [Verification guide](code/README.md)
+22 notes and one technical supplement · 300 pages · [Main results](RESULTS.md) · [Verification guide](code/README.md)
 
 Brocard’s conjecture asks whether there are at least four primes strictly between the squares of any two consecutive odd primes. These notes study the interval
 
@@ -17,6 +15,14 @@ for odd integers $P$. When $P$ and $P+2$ are twin primes, this is exactly the in
 The starting point is a multiplication table. Each integer $h$ in the interval appears in row $r$ precisely when $r$ divides $h$, and its column is then fixed at $h/r$. Counting these positions can give a lower bound for the prime count. The difficulty is to control how often **the same integer** occurs in different rows.
 
 **Status.** These drafts leave Brocard’s conjecture open. An estimate that allows exceptional roots can miss the particular interval one needs. Some results also assume the Riemann hypothesis (RH). Each paper states its own hypotheses.
+
+## Main results
+
+- **Exact counting.** [Note 10](papers/position_matches.pdf) identifies every prime triple responsible for the shortfall in the lower bound. Matching pairs of prime rows up to product $P^{4/3}$ gives the exact prime count for every odd $P\ge 9$.
+- **Exceptional intervals.** The proposed proof in [note 1](papers/prime_exceptional_sets.pdf) bounds the number of exceptions to the prime number theorem between consecutive squares by $O_\varepsilon(N^{3/16+\varepsilon})$ for lower roots in $[N,2N)$, independently of RH.
+- **Limits of separate coefficients.** [Note 22](papers/private_product_cancellation.pdf) allows row and column coefficients to be chosen after inspecting the entire interval. At almost all odd roots, approximating the joint divisor test still costs more than any fixed power of the logarithm at the accuracy sought.
+
+The [synopsis](RESULTS.md) works through the example $P=29$, explains why the surplus stays near 19% of the survivors in two different regimes, and gives the precise scope of the obstruction.
 
 ## Reading guide
 
@@ -86,6 +92,8 @@ python check.py
 ```
 
 The default run visits all 21 programs. Use `python check.py --full --verbose` for the larger scans, the 100-root comparison and the printed results. The [verification guide](code/README.md) explains what each program checks and how to run it separately. The [Appendix C table](data/appendix_c.csv) gives the comparison values printed in note 3.
+
+The [Self-test workflow](.github/workflows/self-test.yml) runs the standard checks on pushes and pull requests when GitHub Actions is enabled. To run the larger scans, select **Actions → Self-test → Run workflow**, check the full suite option and start the run.
 
 The programs check finite inequalities, counts and numerical examples. The proofs of the analytic estimates require separate review.
 
