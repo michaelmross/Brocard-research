@@ -1,0 +1,5 @@
+method,correlation,rmse,q_min_predicted,pooled_rmse,wins
+constant,,0.001365,,0.001210,24
+left,0.8354,0.000496,283,0.000793,24
+midpoint,0.8492,0.000480,281,0.000791,9
+product,0.9109,0.000404,269,0.000786,42
