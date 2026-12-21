@@ -1,4 +1,4 @@
-# Brocard’s conjecture and primes between squares
+# Primes Between Squares and the Limits of the Multiplication Table
 
 **Research drafts · Michael M. Ross · December 21, 2026**
 
