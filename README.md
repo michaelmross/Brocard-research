@@ -1,5 +1,7 @@
 # Brocard’s conjecture and primes between squares
 
+[![tier-1 selftests](https://github.com/michaelmross/Brocard-research/actions/workflows/selftest.yml/badge.svg)](https://github.com/michaelmross/Brocard-research/actions/workflows/selftest.yml)
+
 **Research drafts · Michael M. Ross · December 21, 2026**
 
 22 notes and one technical supplement · 300 pages · [Verification guide](code/README.md)
