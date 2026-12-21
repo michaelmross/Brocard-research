@@ -2,7 +2,7 @@
 
 **Research drafts · Michael M. Ross · December 21, 2026**
 
-22 notes and one technical supplement · 300 pages · [Main results](RESULTS.md) · [Verification guide](code/README.md)
+22 notes and one technical supplement · 300 pages · [Main results](results.md) · [Verification guide](code/README.md)
 
 Brocard’s conjecture asks whether there are at least four primes strictly between the squares of any two consecutive odd primes. These notes study the interval
 
