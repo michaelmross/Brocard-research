@@ -4,7 +4,9 @@
 
 [![tier-1 selftests](https://github.com/michaelmross/Brocard-research/actions/workflows/self-test.yml/badge.svg)](https://github.com/michaelmross/Brocard-research/actions/workflows/self-test.yml)
 
-22 notes and one technical supplement · 300 pages · [Main results](results.md) · [Verification guide](code/README.md)
+22 notes and one technical supplement · 300 pages  · A collaboration with ChatGPT Astra and Claude Fable
+
+**[Main results](results.md) · [Verification guide](code/README.md)**
 
 Brocard’s conjecture asks whether there are at least four primes strictly between the squares of any two consecutive odd primes. These notes study the interval
 
